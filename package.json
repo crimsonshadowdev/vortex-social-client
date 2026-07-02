@@ -3,7 +3,7 @@
   "version": "1.0.0",
   
   "scripts": {
-    "build": "webpack --mode production"
+    "build": "webpack --mode production && cp _redirects dist/"
   },
   "dependencies": {
     "react": "^18.2.0",
