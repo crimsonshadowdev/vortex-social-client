@@ -1,9 +1,8 @@
-import path from 'path';
-
-export default {
+const path = require('path');
+module.exports = {
   entry: './src/index.js',
   output: {
-    path: path.resolve('dist'),
+    path: path.resolve(__dirname, 'dist'),
     filename: 'bundle.js',
     publicPath: '/'
   },
