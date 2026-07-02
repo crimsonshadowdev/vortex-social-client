@@ -1,12 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
-import Home from './pages/Home';
-import Login from './pages/Login';
-import Register from './pages/Register';
-import Chat from './pages/Chat';
-import Stories from './pages/Stories';
-import Settings from './pages/Settings';
-import Certify from './pages/Certify';
+import Home from './pages/Home.js';
+import Login from './pages/Login.js';
+import Register from './pages/Register.js';
+import Chat from './pages/Chat.js';
+import Stories from './pages/Stories.js';
+import Settings from './pages/Settings.js';
+import Certify from './pages/Certify.js';
 import { io } from 'socket.io-client';
 
 function App() {
